@@ -47,5 +47,3 @@ Para asegurar la integridad del historial, se emplearon:
 - `git log --oneline`: Para visualizar el historial de commits de forma resumida.
 
 ---
-
-© 2026 - Ciclo Formativo de Grado Superior
